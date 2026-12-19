@@ -5,7 +5,7 @@ Platform     : Coding Ninjas
 Pattern      : Math
 Difficulty   : Easy
 
-Approach     :
+Approach     : 
 
 Time Complexity  :
 Space Complexity :

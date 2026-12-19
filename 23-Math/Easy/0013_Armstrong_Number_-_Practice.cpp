@@ -19,18 +19,14 @@ Author       : Om Singh
 
 #include <bits/stdc++.h>
 using namespace std;
-
-void solve()
+int main ()
 {
-
-}
-
-int main()
-{
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
-
-    solve();
-
-    return 0;
+    int n, last_digit;
+    while(n!=0)
+    {
+        last_digit=n%10;
+        rev=rev*10 + last_digit;
+        n/=10;
+    }
+    return rev;
 }

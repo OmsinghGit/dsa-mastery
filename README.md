@@ -17,5 +17,6 @@ This is not just a collection of code; it is a learning system for building:
 - pattern recognition
 - coding confidence
 - interview readiness
+- Target with 500 leetcode questions
 
 > Consistency beats intensity. Every solved problem adds to the foundation.
